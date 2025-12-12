@@ -1,0 +1,66 @@
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+.resume-container {
+    display: flex;
+    max-width: 1000px;
+    margin: auto;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.sidebar {
+    width: 30%;
+    background-color: #fbe3e8; 
+    padding: 20px;
+    color: #333;
+}
+
+.main-content {
+    width: 70%;
+    padding: 40px;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #555;
+    margin-top: 0;
+}
+
+h3 {
+    border-bottom: 2px solid #ff69b4; 
+    padding-bottom: 5px;
+    margin-top: 25px;
+}
+
+ul, ol {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+.profile-pic-container {
+    width: 150px;
+    height: 150px;
+    margin: auto;
+    border-radius: 50%;
+    background-color: #ff69b4; 
+    overflow: hidden; 
+}
+
+.profile-pic-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    border-radius: 50%;
+}
